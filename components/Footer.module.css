@@ -1,0 +1,25 @@
+.footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+.links {
+  margin-bottom: 1rem;
+}
+
+.link {
+  margin: 0 1rem;
+  color: #d4af37;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.copy {
+  font-size: 0.9rem;
+  color: #aaa;
+}

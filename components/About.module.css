@@ -1,0 +1,24 @@
+.about {
+  padding: 6rem 2rem;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  color: #d4af37;
+}
+
+.text {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  color: #ddd;
+  line-height: 1.6;
+}

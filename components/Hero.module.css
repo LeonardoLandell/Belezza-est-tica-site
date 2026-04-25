@@ -1,0 +1,61 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+
+  /* Banner como fundo */
+  background: url("/bannerfic.png") center/cover no-repeat;
+}
+
+/* Overlay dourado/preto */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.7),
+    rgba(212, 175, 55, 0.4)
+  );
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 2rem;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.highlight {
+  color: #d4af37;
+}
+
+.description {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  color: #eee;
+}
+
+.button {
+  margin-top: 2rem;
+  background: #d4af37;
+  color: black;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #b8860b;
+}
